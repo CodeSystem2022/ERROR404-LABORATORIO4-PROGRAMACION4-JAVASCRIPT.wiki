@@ -51,7 +51,7 @@ En este repositorio del grupo  <img width="40" height="40" src="https://img.icon
 | CLASE | SCRUM | DESARROLLADOR/A | FINALIZADO |
 | ----- | ------ | -------------- | ---------- |
 | 1 | Alsina, Maximiliano Gabriel | Berrini, Alejandro | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> 14 AUG |
-| 2 | Calle, Sonia | Chavez, Rodrigo | 28 AUG |
+| 2 | Calle, Sonia | Chavez, Rodrigo | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> 28 AUG |
 | 3 | Costa, Maria Eugenia | Navarro, Lucas | 4 SEP |
 | 4 | Sanguinetti Flores, Pablo | Ahumada, Brian | |
 | 5 | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | |
