@@ -28,9 +28,9 @@ En este repositorio del grupo  <img width="40" height="40" src="https://img.icon
 
 ## <img width="40" height="40" src="https://img.icons8.com/color/40/book.png" alt="book"/>  Clases
 
-- Clase 1 - Lunes 14 Agosto
+- [Clase 1](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-JAVASCRIPT/tree/main/ecomerce2022/client) - Lunes 14 Agosto: Clase 01 E-commerce Básico Parte 01
 
-- Clase 2 - Lunes 28 Agosto
+- [Clase 2](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-JAVASCRIPT/tree/main/ecomerce2022/client) - Lunes 28 Agosto: Clase 01 E-commerce Básico Parte 02
 
 - Clase 3 - Lunes 4 Septiembre
 
@@ -48,16 +48,16 @@ En este repositorio del grupo  <img width="40" height="40" src="https://img.icon
 
 ## <img width="40" height="40" src="https://img.icons8.com/external-flaticons-lineal-color-flat-icons/40/external-scrum-ux-and-ui-icons-flaticons-lineal-color-flat-icons.png" alt="external-scrum-ux-and-ui-icons-flaticons-lineal-color-flat-icons"/> Scrum y responsable de la tarea
 
-| CLASE | SCRUM | DESARROLLADOR/A |
-| ----- | ------ | -------------- |
-| 1 | Alsina, Maximiliano Gabriel | Berrini, Alejandro |
-| 2 | Calle, Sonia | Chavez, Rodrigo |
-| 3 | Costa, Maria Eugenia | Navarro, Lucas |
-| 4 | Sanguinetti Flores, Pablo | Ahumada, Brian |
-| 5 | Alancay, Abel Matias | Alsina, Maximiliano Gabriel |
-| 6 | Berrini, Alejandro | Calle, Sonia |
-| 7 | Chavez, Rodrigo | Costa, Maria Eugenia |
-| 8 | Ahumada, Brian | Alancay, Abel Matias |
+| CLASE | SCRUM | DESARROLLADOR/A | FINALIZADO |
+| ----- | ------ | -------------- | ---------- |
+| 1 | Alsina, Maximiliano Gabriel | Berrini, Alejandro | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> 14 AUG |
+| 2 | Calle, Sonia | Chavez, Rodrigo | 28 AUG |
+| 3 | Costa, Maria Eugenia | Navarro, Lucas | 4 SEP |
+| 4 | Sanguinetti Flores, Pablo | Ahumada, Brian | |
+| 5 | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | |
+| 6 | Berrini, Alejandro | Calle, Sonia | |
+| 7 | Chavez, Rodrigo | Costa, Maria Eugenia | |
+| 8 | Ahumada, Brian | Alancay, Abel Matias | |
 
 -> [Link al **Dashboard**](https://github.com/orgs/CodeSystem2022/projects/1146)
 
