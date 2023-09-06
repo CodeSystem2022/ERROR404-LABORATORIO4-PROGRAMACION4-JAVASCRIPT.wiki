@@ -44,6 +44,12 @@ En este repositorio del grupo  <img width="40" height="40" src="https://img.icon
 
 - Clase 8 - Lunes 9 de Octubre 
 
+- Feriado puente: 16 de  Octubre
+
+- Clase 9 - Lunes 23 de Octubre
+
+- Clase 10 - Lunes 30 Octubre
+
 ---
 
 ## <img width="40" height="40" src="https://img.icons8.com/external-flaticons-lineal-color-flat-icons/40/external-scrum-ux-and-ui-icons-flaticons-lineal-color-flat-icons.png" alt="external-scrum-ux-and-ui-icons-flaticons-lineal-color-flat-icons"/> Scrum y responsable de la tarea
@@ -58,6 +64,9 @@ En este repositorio del grupo  <img width="40" height="40" src="https://img.icon
 | 6 - 25 SEP | Berrini, Alejandro | Calle, Sonia | x |
 | 7 - 2 OCT | Chavez, Rodrigo | Costa, Maria Eugenia | x |
 | 8 - 9 OCT | Ahumada, Brian | Alancay, Abel Matias | x |
+| 9 - 23 OCT | Alsina, Maximiliano Gabriel | Berrini, Alejandro  | x |
+| 10 - 30 OCT | Calle, Sonia |  Chavez, Rodrigo | x |
+
 
 -> [Link al **Dashboard**](https://github.com/orgs/CodeSystem2022/projects/1146)
 
