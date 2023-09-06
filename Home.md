@@ -54,10 +54,10 @@ En este repositorio del grupo  <img width="40" height="40" src="https://img.icon
 | 2 - 28 AUG| Calle, Sonia | Chavez, Rodrigo | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
 | 3 - 4 SEP | Costa, Maria Eugenia | Navarro, Lucas | x |
 | 4 - 11 SEP | Sanguinetti Flores, Pablo | Ahumada, Brian | x |
-| 5 - 18 OCT | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | x |
-| 6 | Berrini, Alejandro | Calle, Sonia | x |
-| 7 | Chavez, Rodrigo | Costa, Maria Eugenia | x |
-| 8 | Ahumada, Brian | Alancay, Abel Matias | x |
+| 5 - 18 SEP | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | x |
+| 6 - 25 SEP | Berrini, Alejandro | Calle, Sonia | x |
+| 7 - 2 OCT | Chavez, Rodrigo | Costa, Maria Eugenia | x |
+| 8 - 9 OCT | Ahumada, Brian | Alancay, Abel Matias | x |
 
 -> [Link al **Dashboard**](https://github.com/orgs/CodeSystem2022/projects/1146)
 
