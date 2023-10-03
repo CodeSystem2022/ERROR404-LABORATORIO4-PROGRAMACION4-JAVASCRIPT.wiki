@@ -38,9 +38,9 @@ En este repositorio del grupo  <img width="40" height="40" src="https://img.icon
 
 - [Clase 5](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-JAVASCRIPT/tree/main/PERN-stack)  - Lunes 18 Septiembre: Proyecto con stack pern por Daniel Guerrero -> Parte 1
 
-- [Clase 6 - Lunes 25 Septiembre](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-JAVASCRIPT/tree/main/PERN-stack): Proyecto con stack pern por Daniel Guerrero -> Parte 2
+- [Clase 6 - Lunes 25 Septiembre](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-JAVASCRIPT/tree/main/PERN-stack): Proyecto con stack pern por Daniel Guerrero -> Parte 2. CRUD de tarea
 
-- Clase 7 - Lunes 2 de Octubre: Proyecto con stack pern por Daniel Guerrero -> Parte 3
+- [Clase 7 - Lunes 2 de Octubre](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-JAVASCRIPT/tree/main/PERN-stack): Proyecto con stack pern por Daniel Guerrero -> Parte 3. Creación de usuario, con autenticación por medio de token.
 
 - Clase 8 - Lunes 9 de Octubre 
 
@@ -62,10 +62,11 @@ En este repositorio del grupo  <img width="40" height="40" src="https://img.icon
 | 4 - 11 SEP | Sanguinetti Flores, Pablo | Ahumada, Brian | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
 | 5 - 18 SEP | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
 | 6 - 25 SEP | Chavez, Rodrigo | Costa, Maria Eugenia  | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> |
-| 7 - 2 OCT |  Berrini, Alejandro | Calle, Sonia | x |
-| 8 - 9 OCT | Ahumada, Brian | Alancay, Abel Matias | x |
-| 9 - 23 OCT | Alsina, Maximiliano Gabriel | Berrini, Alejandro  | x |
-| 10 - 30 OCT | Calle, Sonia |  Chavez, Rodrigo | x |
+| 7 - 2 OCT |  Chavez, Rodrigo | Costa, Maria Eugenia | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
+| 8 - 9 OCT |  Berrini, Alejandro | Calle, Sonia | x |
+| 9 - 23 OCT | Ahumada, Brian | Alancay, Abel Matias | x |
+| 10 - 30 OCT | Alsina, Maximiliano Gabriel | Berrini, Alejandro  | x |
+| 11 - 8 NOV | Calle, Sonia |  Chavez, Rodrigo | x |
 
 
 -> [Link al **Dashboard**](https://github.com/orgs/CodeSystem2022/projects/1146)
