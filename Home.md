@@ -32,9 +32,11 @@ En este repositorio del grupo  <img width="40" height="40" src="https://img.icon
 
 - [Clase 2](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-JAVASCRIPT/tree/main/ecomerce2022/client) - Lunes 28 Agosto: Clase 01 E-commerce Básico Parte 02
 
-- [Clase 3 - Lunes 4 Septiembre](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-JAVASCRIPT/tree/main/ecomerce2022/client): Clase 03 E-commerce Básico Parte 03
+- [Clase 3](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-JAVASCRIPT/tree/main/ecomerce2022/client) - Lunes 4 Septiembre: Clase 03 E-commerce Básico Parte 03
 
-- [Clase 5 - Lunes 18 Septiembre](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-JAVASCRIPT/tree/main/PERN-stack): Proyecto con stack pern por Daniel Guerrero -> Parte 1
+- Clase 4 -> tuvimos el examen de Diseño, no hay clase
+
+- [Clase 5](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-JAVASCRIPT/tree/main/PERN-stack)  - Lunes 18 Septiembre: Proyecto con stack pern por Daniel Guerrero -> Parte 1
 
 - Clase 6 - Lunes 25 Septiembre
 
@@ -56,9 +58,9 @@ En este repositorio del grupo  <img width="40" height="40" src="https://img.icon
 | ----- | ------ | -------------- | ---------- |
 | 1 - 14 AUG| Alsina, Maximiliano Gabriel | Berrini, Alejandro | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
 | 2 - 28 AUG| Calle, Sonia | Chavez, Rodrigo | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
-| 3 - 4 SEP | Costa, Maria Eugenia | Navarro, Lucas | x |
-| 4 - 11 SEP | Sanguinetti Flores, Pablo | Ahumada, Brian | x |
-| 5 - 18 SEP | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | x |
+| 3 - 4 SEP | Costa, Maria Eugenia | Navarro, Lucas | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
+| 4 - 11 SEP | Sanguinetti Flores, Pablo | Ahumada, Brian | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
+| 5 - 18 SEP | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
 | 6 - 25 SEP | Berrini, Alejandro | Calle, Sonia | x |
 | 7 - 2 OCT | Chavez, Rodrigo | Costa, Maria Eugenia | x |
 | 8 - 9 OCT | Ahumada, Brian | Alancay, Abel Matias | x |
