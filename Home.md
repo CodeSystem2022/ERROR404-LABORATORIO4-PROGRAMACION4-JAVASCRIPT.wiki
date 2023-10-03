@@ -34,9 +34,7 @@ En este repositorio del grupo  <img width="40" height="40" src="https://img.icon
 
 - [Clase 3 - Lunes 4 Septiembre](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-JAVASCRIPT/tree/main/ecomerce2022/client): Clase 03 E-commerce Básico Parte 03
 
-- Clase 4 - Lunes 11 Septiembre
-
-- Clase 5 - Lunes 18 Septiembre
+- [Clase 5 - Lunes 18 Septiembre](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-JAVASCRIPT/tree/main/PERN-stack): Proyecto con stack pern por Daniel Guerrero -> Parte 1
 
 - Clase 6 - Lunes 25 Septiembre
 
