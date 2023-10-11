@@ -63,7 +63,7 @@ En este repositorio del grupo  <img width="40" height="40" src="https://img.icon
 | 5 - 18 SEP | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
 | 6 - 25 SEP | Chavez, Rodrigo | Costa, Maria Eugenia  | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> |
 | 7 - 2 OCT |  Chavez, Rodrigo | Costa, Maria Eugenia | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
-| 8 - 9 OCT |  Berrini, Alejandro | Calle, Sonia | x |
+| 8 - 9 OCT | Calle, Sonia   | Berrini, Alejandro | x |
 | 9 - 23 OCT | Ahumada, Brian | Alancay, Abel Matias | x |
 | 10 - 30 OCT | Alsina, Maximiliano Gabriel | Berrini, Alejandro  | x |
 | 11 - 8 NOV | Calle, Sonia |  Chavez, Rodrigo | x |
