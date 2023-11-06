@@ -42,13 +42,13 @@ En este repositorio del grupo  <img width="40" height="40" src="https://img.icon
 
 - [Clase 7 - Lunes 2 de Octubre](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-JAVASCRIPT/tree/main/PERN-stack): Proyecto con stack pern por Daniel Guerrero -> Parte 3. Creación de usuario, con autenticación por medio de token.
 
-- Clase 8 - Lunes 9 de Octubre 
+- Clase 8 - Lunes 9 de Octubre  -> Proyecto optativo para subir la repositorio, comenzamos a trabajar en el proyecto final (no lo subimos)
 
-- Feriado puente: 16 de  Octubre
+- Feriado puente: 16 de  Octubre -> Proyecto optativo para subir la repositorio, comenzamos a trabajar en el proyecto final (no lo subimos)
 
-- Clase 9 - Lunes 23 de Octubre
+- Clase 9 - Lunes 23 de Octubre -> Proyecto optativo para subir la repositorio, comenzamos a trabajar en el proyecto final (no lo subimos)
 
-- Clase 10 - Lunes 30 Octubre
+- Clase 10 - Lunes 30 Octubre -> Proyecto optativo para subir la repositorio, comenzamos a trabajar en el proyecto final (no lo subimos)
 
 ---
 
